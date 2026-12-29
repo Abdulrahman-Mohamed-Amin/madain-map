@@ -63,10 +63,12 @@ jobs:
           rm -rf docs.old docs.failed
           [ -d docs ] && mv docs docs.old
           mv docs.new docs
-          pm2 startOrReload ecosystem.config.cjs --update-env
+          started=1
+          pm2 startOrReload ecosystem.config.cjs --update-env || started=0
 
           ok=0
           for i in $(seq 1 15); do
+            [ "$started" = 1 ] || break
             sleep 2
             if curl -fsS -o /dev/null "http://127.0.0.1:$APP_PORT/"; then ok=1; break; fi
           done
