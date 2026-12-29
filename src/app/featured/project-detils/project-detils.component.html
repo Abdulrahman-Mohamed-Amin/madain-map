@@ -62,7 +62,6 @@
 
     <div class="description ">
         <div class="des">
-            <!-- <h2 class="title">{{"projects_info.des_title" | translate}} </h2> -->
             <p>{{lang == "ar" ? project?.arDescription :project?.enDescription}}</p>
         </div>
 
@@ -144,44 +143,35 @@
                 <div class="col-6 col-lg-2 col-md-3 col-sm-4">
                     <div class="unit-card" [class.unit-card--sold]="u.isSealed">
 
-                      <!-- أوفرلاي المباع -->
-                      @if(u.isSealed) {
-                        <div class="uc-sold-ov">
-                          <div class="uc-sold-badge">
-                            <i class="fas fa-check-circle"></i>
-                            <span>{{"projects_info.unit_des.sold" | translate}}</span>
-                          </div>
-                        </div>
-                      }
-
-                      <!-- رأس: نوع + كود -->
+                      <!-- كود الوحدة + الحالة -->
                       <div class="uc-head">
-                        <span class="uc-type" [class.uc-type--roof]="u.arDescription == 'ملحق'">
-                          <i class="far fa-home"></i>
-                          {{lang == 'ar' ? u.arDescription : u.arDescription == 'شقة' ? 'Apt' : 'Roof'}}
+                        <span class="uc-code" dir="ltr">{{u.arTitle}}</span>
+                        <span class="uc-status">
+                          {{(u.isSealed ? "projects_info.unit_des.sold" : "projects_info.available") | translate}}
                         </span>
-                        <span class="uc-code">{{u.arTitle}}</span>
                       </div>
-
-                      <!-- السعر -->
-                      <div class="uc-price">
-                        <span class="uc-amount">{{u.price | number}}</span>
-                        <span class="uc-currency">{{"projects_info.unit_des.price" | translate}}</span>
-                      </div>
-
-                      <div class="uc-divider"></div>
+                      <span class="uc-type">{{lang == 'ar' ? u.arDescription : u.arDescription == 'شقة' ? 'Apartment' : 'Roof'}}</span>
 
                       <!-- التفاصيل -->
-                      <div class="uc-stats">
-                        <span class="uc-stat"><i class="fas fa-bed"></i>{{u.enTitle}}</span>
-                        <span class="uc-sep"></span>
-                        <span class="uc-stat"><i class="fas fa-ruler-combined"></i>{{u.area}}م²</span>
-                        <span class="uc-sep"></span>
-                        <span class="uc-stat"><i class="fas fa-layer-group"></i>{{u.floor}}</span>
-                      </div>
+                      <ul class="uc-specs">
+                        <li>
+                          <i class="fas fa-bed"></i>
+                          <span class="uc-label">{{"projects_info.unit_des.rooms" | translate}}</span>
+                          <span class="uc-value">{{u.enTitle}}</span>
+                        </li>
+                        <li>
+                          <i class="fas fa-ruler-combined"></i>
+                          <span class="uc-label">{{"projects_info.unit_des.area" | translate}}</span>
+                          <span class="uc-value">{{u.area}} {{"projects_info.unit_des.metar" | translate}}²</span>
+                        </li>
+                        <li>
+                          <i class="fas fa-layer-group"></i>
+                          <span class="uc-label">{{"projects_info.unit_des.floor" | translate}}</span>
+                          <span class="uc-value">{{u.floor}}</span>
+                        </li>
+                      </ul>
 
                     </div>
-
                 </div>
                 }
             </div>
@@ -253,21 +243,6 @@
                     </div>
                 </div>
                 
-                <!-- Map -->
-                <!-- <div class="col-lg-6">
-                    <div class="map-card h-100">
-                        <div class="map-frame">
-                            <iframe [src]=""
-                                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
-                            </iframe>
-                        </div>
-
-                        <div class="map-meta">
-                            <span class="chip">حي بطحاء قريش • مكة</span>
-                            <span class="chip outline">وصول سريع للطرق</span>
-                        </div>
-                    </div>
-                </div> -->
 
 
             </div>
@@ -278,22 +253,5 @@
 
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <app-footer></app-footer>

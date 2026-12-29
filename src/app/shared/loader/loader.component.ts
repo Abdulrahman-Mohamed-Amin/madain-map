@@ -19,9 +19,6 @@ export class LoaderComponent implements OnInit, OnDestroy {
   brandIn   = false;
   lang: 'ar' | 'en' = 'ar';
 
-  readonly arLogo = 'https://res.cloudinary.com/drvtf0l8n/image/upload/v1760708047/%D9%84%D9%88%D8%AC%D9%88_%D8%A7%D8%A8%D9%8A%D8%B6_%D9%A1%D9%A5%D9%A0_%D8%A8%D9%83%D8%B3%D9%84_cbm0mm.png';
-  readonly enLogo = 'https://res.cloudinary.com/drvtf0l8n/image/upload/v1761725145/logo_left_doy3cf.png';
-
   private subs: Subscription[] = [];
   private timers: ReturnType<typeof setTimeout>[] = [];
 

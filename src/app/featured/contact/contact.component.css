@@ -388,14 +388,10 @@ html.ar .hc:hover { transform: translateX(-6px); }
 }
 
 /* row that contains only full-width chip groups */
-.m-row--chips {
-  grid-template-columns: 1fr;
-}
 
 .m-field {
   position: relative;
 }
-.m-field--full { grid-column: span 2; }
 
 /* Chips container */
 .m-chips-block {
@@ -540,7 +536,6 @@ html.ar .hc:hover { transform: translateX(-6px); }
   .hc { flex: 1 1 100%; }
   .c-row { grid-template-columns: 1fr; }
   .m-row { grid-template-columns: 1fr; }
-  .m-field--full { grid-column: span 1; }
   .m-form { padding: 24px 20px 22px; }
   .m-modal__hd { padding: 22px 20px 18px; }
   .m-form__actions { flex-direction: column-reverse; }

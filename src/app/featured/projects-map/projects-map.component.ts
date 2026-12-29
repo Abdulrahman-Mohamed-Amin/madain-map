@@ -12,6 +12,7 @@ import { ActivatedRoute, RouterModule } from '@angular/router';
 import { ProjectsService } from '../../core/services/projects.service';
 import { Project } from '../../core/interface/project';
 import { LanguageService } from '../../core/language.service';
+import { toSlug } from '../../core/utils/slug.util';
 import { MetaService } from '../../core/meta.service';
 import { environment } from '../../../environments/environment';
 import { forkJoin } from 'rxjs';
@@ -133,11 +134,9 @@ export class ProjectsMapComponent implements AfterViewInit, OnDestroy {
   private linesSvg!: SVGSVGElement;
   regions = REGIONS;
   selectedRegion: Region = REGIONS[0];
-  activeFilter: 'all' | 'completed' | 'under' = 'all';
   lang = 'ar';
   mediaUrl = environment.mediaUrl;
   loading = true;
-  stats = { total: 0, completed: 0, under: 0 };
 
   constructor(
     @Inject(PLATFORM_ID) private platformId: Object,
@@ -191,7 +190,6 @@ export class ProjectsMapComponent implements AfterViewInit, OnDestroy {
               ...DX_DY_PRESETS[i % DX_DY_PRESETS.length],
               isCompleted: this.checkCompleted(p),
             }));
-            this.updateStats();
             setTimeout(() => this.initMap(), 60);
           },
           error: () => {
@@ -257,35 +255,16 @@ export class ProjectsMapComponent implements AfterViewInit, OnDestroy {
   visibleIds(): Set<number> {
     return new Set(
       this.markerData
-        .filter(({ project: p, isCompleted }) => {
+        .filter(({ project: p }) => {
           if (
             this.selectedRegion.filter &&
             !(p.arLocationName ?? '').includes(this.selectedRegion.filter)
           )
             return false;
-          if (this.activeFilter === 'completed' && !isCompleted) return false;
-          if (this.activeFilter === 'under' && isCompleted) return false;
           return true;
         })
         .map(({ project }) => project.id)
     );
-  }
-
-  updateStats() {
-    this.stats = {
-      total: this.markerData.length,
-      completed: this.markerData.filter((d) => d.isCompleted).length,
-      under: this.markerData.filter((d) => !d.isCompleted).length,
-    };
-  }
-
-  toSlug(name: string | undefined) {
-    return (name ?? '')
-      .toLowerCase()
-      .trim()
-      .replace(/\s+/g, '-')
-      .replace(/[^a-z0-9-]/g, '')
-      .replace(/-+/g, '-');
   }
 
   // ─── map init ──────────────────────────────────────────────────────────────
@@ -414,7 +393,6 @@ export class ProjectsMapComponent implements AfterViewInit, OnDestroy {
   onRegionChange(event: Event) {
     const id = (event.target as HTMLSelectElement).value;
     this.selectedRegion = REGIONS.find((r) => r.id === id) ?? REGIONS[0];
-    this.updateStats();
 
     if (!this.map) return;
     const r = this.selectedRegion;
@@ -449,11 +427,6 @@ export class ProjectsMapComponent implements AfterViewInit, OnDestroy {
     setTimeout(() => {
       this.openPopup(project, isCompleted);
     }, 1500);
-  }
-
-  setFilter(f: 'all' | 'completed' | 'under') {
-    this.activeFilter = f;
-    this.syncMarkerVisibility();
   }
 
   // ─── draw helpers ──────────────────────────────────────────────────────────
@@ -589,7 +562,7 @@ export class ProjectsMapComponent implements AfterViewInit, OnDestroy {
     const imgSrc = project.interfaceImagePath
       ? this.mediaUrl + project.interfaceImagePath
       : null;
-    const slug = this.toSlug(project.enTitle);
+    const slug = toSlug(project.enTitle);
     const dir = this.lang === 'ar' ? 'rtl' : 'ltr';
 
     const isMobile = window.innerWidth < 480;

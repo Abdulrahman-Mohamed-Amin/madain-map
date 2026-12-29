@@ -31,22 +31,6 @@ section{
   height: 350px;
   background-position-x: 25%;
 }
-
-.s3 {
-  height: 380px;
-  width: 120px;
-  background-position-x: 50%;
-}
-
-.s4 {
-  height: 350px;
-  background-position-x: 75%;
-}
-
-.s5 {
-  height: 320px;
-  background-position-x: 100%;
-}
 .box h2{
     color: var(--lighit2);
     font-weight: bold;

@@ -82,18 +82,6 @@ top: -50px;
 .stats .col-12{
     background: transparent;
 }
-.stats .num{
-    text-align: center;
-}
-.num p{
-    margin: 0;
-    font-size: 40px;
-    display: flex;
-    gap: 10px;
-    justify-content: center;
-    color: #AE8C64;
-    font-weight: bold;
-}
 
 @media(max-width:768px){
     section{

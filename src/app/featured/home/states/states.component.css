@@ -44,12 +44,6 @@
   color: #fff;
 }
 
-.stats__subtitle{
-  margin: 10px 0 0;
-  color: rgba(0,55,72,.65);
-  line-height: 1.7;
-}
-
 .stats__grid{
   display: grid;
   gap: 14px;
@@ -95,13 +89,6 @@
 
   align-items: center;
   gap: 10px;
-}
-
-.js-count{
-  font-size: 34px;
-  font-weight: 850;
-  letter-spacing: .2px;
-  color: var(--dark);
 }
 
 .stat-card small{

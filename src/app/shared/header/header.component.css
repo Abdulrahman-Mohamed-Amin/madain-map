@@ -261,27 +261,6 @@ header img { cursor: pointer; }
 
 
 /* ══ Footer text inside nav ═══════════════════════════════════ */
-.mn-footer {
-  margin-top: 32px;
-  padding-top: 20px;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-
-  opacity: 0;
-  transform: translateY(10px);
-  transition: opacity 0.5s ease 0.35s, transform 0.5s ease 0.35s;
-}
-
-.mob-nav--open .mn-footer {
-  opacity: 1;
-  transform: none;
-}
-
-.mn-brand {
-  font-size: 11px;
-  letter-spacing: 3px;
-  color: rgba(206, 140, 91, 0.4);
-  text-transform: uppercase;
-}
 
 
 /* ══ Language Toggle (shared) ═════════════════════════════════ */

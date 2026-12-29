@@ -90,8 +90,4 @@ export class MetaService {
     }
     script.textContent = JSON.stringify(data);
   }
-
-  removeJsonLd(id = 'page-jsonld'): void {
-    this.doc.getElementById(id)?.remove();
-  }
 }

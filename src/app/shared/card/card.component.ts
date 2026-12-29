@@ -2,7 +2,7 @@ import {
   Component, Input, OnInit, AfterViewInit, OnDestroy,
   ViewChild, ElementRef, Inject, PLATFORM_ID
 } from '@angular/core';
-import { isPlatformBrowser, NgClass, CommonModule } from '@angular/common';
+import { isPlatformBrowser, NgClass } from '@angular/common';
 import { Project } from '../../core/interface/project';
 import { environment } from '../../../environments/environment';
 import { RouterModule } from '@angular/router';
@@ -17,7 +17,7 @@ import { toSlug } from '../../core/utils/slug.util';
   // من غير ده Angular بيعيد استخدام الـ HTML القديم وبيفضل فيه صور/حالات غلط، فبنرسم الجزء ده من جديد في المتصفح.
   host: { ngSkipHydration: 'true' },
   standalone: true,
-  imports: [RouterModule, TranslateModule, NgClass, CommonModule],
+  imports: [RouterModule, TranslateModule, NgClass],
   templateUrl: './card.component.html',
   styleUrls: ['./card.component.css']
 })

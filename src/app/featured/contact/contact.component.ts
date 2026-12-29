@@ -6,12 +6,11 @@ import emailjs from 'emailjs-com';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { MetaService } from '../../core/meta.service';
 import { LanguageService } from '../../core/language.service';
-import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-contact',
   standalone: true,
-  imports: [HeaderComponent, FooterComponent, ReactiveFormsModule, TranslateModule, CommonModule],
+  imports: [HeaderComponent, FooterComponent, ReactiveFormsModule, TranslateModule],
   templateUrl: './contact.component.html',
   styleUrl: './contact.component.css'
 })

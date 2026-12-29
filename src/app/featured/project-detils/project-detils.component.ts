@@ -25,7 +25,6 @@ import { toSlug } from '../../core/utils/slug.util';
 })
 export class ProjectDetilsComponent {
   url = environment.mediaUrl
-  mapUrl = ''
   project: Project | null = null
   lang: string = ''
   surfaceArea: string = ''
@@ -41,14 +40,6 @@ export class ProjectDetilsComponent {
   }
 
   ngOnInit(): void {
-  // this.idService.getSelectedProject().subscribe(id => {
-  //   if (!id) {
-  //     return;
-  //   }
-  //   this.id = id;
-  //   this.getProject();
-  // });
-
  this._route.paramMap.subscribe(params => {
   const id = params.get('id');
 
@@ -145,8 +136,8 @@ export class ProjectDetilsComponent {
   }
 
   getSoldUnit() {
-    let sold = this.project?.buildings.map(b => {
-      let s = b.units.filter(u => u.isSealed).length
+    this.project?.buildings.forEach(b => {
+      const s = b.units.filter(u => u.isSealed).length
       this.countSoldUnit.push({ id: b.id, sold: s })
     })
   }

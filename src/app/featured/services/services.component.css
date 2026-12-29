@@ -87,15 +87,6 @@
 }
 
 /* soft fade into page background */
-.hero-bottom-fade {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 80px;
-  background: linear-gradient(to bottom, transparent, #f0f2f4);
-  z-index: 1;
-}
 
 /* ─── SERVICES SECTION ───────────────────────────────────── */
 .services-wrap {
@@ -178,23 +169,6 @@
 }
 
 /* giant ghost number */
-.srv__number {
-  position: absolute;
-  bottom: 16px;
-  left: 20px;
-  font-size: 7rem;
-  font-weight: 900;
-  line-height: 1;
-  color: rgba(255, 255, 255, 0.1);
-  user-select: none;
-  transition: color 0.5s, transform 0.5s;
-  z-index: 2;
-}
-
-.srv:hover .srv__number {
-  color: rgba(255, 255, 255, 0.22);
-  transform: scale(1.04);
-}
 
 /* decorative corner accents */
 .srv__corner {
@@ -270,29 +244,6 @@ html.en .srv__body {
 }
 
 /* ornamental divider */
-.srv__divider {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 24px;
-}
-
-.srv__divider span {
-  flex: 1;
-  height: 1.5px;
-  background: linear-gradient(90deg, var(--lighit2) 0%, transparent 100%);
-}
-
-.srv__divider span:last-child {
-  background: linear-gradient(90deg, transparent 0%, var(--lighit2) 100%);
-}
-
-.srv__divider i {
-  font-style: normal;
-  font-size: 9px;
-  color: var(--lighit2);
-  flex-shrink: 0;
-}
 
 /* description */
 .srv__desc {
@@ -344,10 +295,6 @@ html.en .srv__body {
 
   .srv__body {
     padding: 36px 32px;
-  }
-
-  .srv__number {
-    font-size: 5rem;
   }
 
   .services-wrap {

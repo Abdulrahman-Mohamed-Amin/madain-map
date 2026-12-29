@@ -6,11 +6,8 @@
   "projects": "projects",
   "contact": "contact",
   "landing": {
-    "eyebrow": "Real Estate Development · Vision 2030",
-    "name": "Madain Real Estate",
     "s1": "We Build Real Value",
     "s2": "and Elevate Lifestyles",
-    "subtitle": "We develop integrated residential communities across Saudi Arabia, delivering quality that matches Vision 2030 ambitions.",
     "btn1": "Projects Map",
     "btn2": "Contact Us",
     "stat1_num": "+20",
@@ -40,15 +37,9 @@
     "madena": "Al Madinah Projects",
     "madena-des": "Distinctive residential projects in the heart of Al Madinah",
     "btn": "View Projects",
-    "title": "Projects",
-    "view": "View Project ",
-    "status_ava": "available",
-    "status_under1": "Under construction",
-    "status_under2": "Under construction",
-    "status_soon": "soon"
+    "title": "Projects"
   },
   "card": {
-    "owner": "Ownership Apartments",
     "more": "More details",
     "build": "Buildings",
     "unit": "Units"
@@ -57,8 +48,6 @@
     "title": "Numbers Reflect Confidence",
     "projects": "projects",
     "project": "project",
-    "builds": "buildings",
-    "build": "building",
     "units": "Units",
     "unit": "Units",
     "land": "Land Area",
@@ -94,20 +83,7 @@
     "related": "More news",
     "latest_title": "Latest News",
     "latest_desc": "Follow the latest from Madain Real Estate: agreements, partnerships, new projects and events.",
-    "view_all": "View all news",
-    "sec1": {
-      "title": "Madain Signs a Memorandum of Understanding with Saudi Bayut",
-      "des1": "In a move that reflects our commitment to developing the digital real estate sector, Madain Real Estate Company has signed a strategic memorandum of understanding with Bayut, the leading real estate marketing platform in Saudi Arabia.",
-      "des2": "This partnership aims to enhance customer experience and expand our presence in the local market through innovative marketing solutions."
-    },
-    "sec2": {
-      "title": "Exclusive meeting with the Chairman of the Board",
-      "des": "In an exclusive interview with Bayut, General Manager outlined the company's next phase, emphasizing our commitment to innovation and digital transformation in the real estate sector. The discussion touched on our most notable achievements, expansion plans both inside and outside the Kingdom, and strategies to enhance the customer and investor experience through advanced technological solutions."
-    },
-    "sec3": {
-      "title": "Operations Manager's Speech",
-      "des": "In this speech, the CEO shares his vision for the company's future, reviewing the most notable achievements of the past period, along with future development and expansion plans. Reaffirming our commitment to excellence and innovation, we highlight the strategic directions that will lead us to new stages of success and sustainability."
-    }
+    "view_all": "View all news"
   },
   "footer": {
     "madain": "Madain, your dream of luxury housing starts with us",
@@ -119,7 +95,6 @@
   },
   "about_sec": {
     "title": "About Us",
-    "title2": "Our values",
     "name": "Mr. Taher Al-Muslih",
     "jop": "Chairman of the Board",
     "speech": "Chairman of the Board's Speech",
@@ -131,7 +106,6 @@
       "head2": "Senior management",
       "mem1": "Mr . Taher Al-muslih",
       "title1": "Chairman of the Board",
-      "mem2": "Dr . Adel Abokris",
       "title2": "Operation Manager",
       "mem3": "Eng . Mostafa Abdulbaky",
       "title3": "projects Manager"
@@ -157,31 +131,7 @@
     }
   },
   "services_sec": {
-    "title": "Services",
-    "item1": {
-      "title": "Real estate development",
-      "des": "We develop high-end residential and commercial projects that combine modern design with high quality, while adhering to the highest standards of sustainability."
-    },
-    "item2": {
-      "title": "Real estate investment",
-      "des": "We provide safe and profitable investment opportunities through a thorough study of the real estate market and specialized consultations that guarantee you the highest return."
-    },
-    "item3": {
-      "title": "Property Management",
-      "des": "Comprehensive solutions for property management, maintenance, and rent collection, ensuring peace of mind and a successful long-term investment."
-    },
-    "item4": {
-      "title": "Real estate marketing",
-      "des": "We use the latest digital marketing strategies and direct relationships to reach target customers and achieve the highest sales rate."
-    },
-    "item5": {
-      "title": "Real estate brokerage",
-      "des": "We provide professional brokerage services for buying, selling, and renting real estate, with an emphasis on reliability and service that meets the expectations of all parties."
-    },
-    "item6": {
-      "title": "Real estate consulting",
-      "des": "Our team provides feasibility studies and accurate market analyses to help you make informed, data-driven investment decisions."
-    }
+    "title": "Services"
   },
   "projects_sec": {
     "title": "Projects",
@@ -222,7 +172,6 @@
       "send": "Send"
     },
     "info": {
-      "title": "Contact Information",
       "email": "Email",
       "phone": "Phone Number",
       "whats": "WhatsApp",
@@ -254,18 +203,16 @@
     "unit_num": "Units",
     "land_area": "Land Area",
     "Surface_area": "Surface Area",
-    "des_title": "Project Description",
     "profile": "Profile",
     "location": "Location",
     "unit_title": "Project Units",
     "available": "Available",
     "sold": "Sold",
     "unit_des": {
-      "price": "S.R",
-      "sold": "sold",
+      "rooms": "Rooms",
       "area": "Area",
-      "rooms": "rooms",
-      "floor": "floor",
+      "floor": "Floor",
+      "sold": "Sold",
       "metar": "m"
     }
   },

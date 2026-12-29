@@ -394,6 +394,7 @@
 }
 
 .status div {
+  white-space: nowrap;
 
   padding: 5px 8px;
   font-size: 13px;
@@ -415,151 +416,123 @@
 
 
 /* ══════════════════════════════════
-   بطاقة الوحدة — ميني كارد أنيق
+   بطاقة الوحدة
 ══════════════════════════════════ */
 .unit-card {
-  position: relative;
+  height: 100%;
+  padding: 16px;
   background: #fff;
-  border-radius: 14px;
-  border: 1px solid rgba(0, 55, 72, 0.09);
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0, 55, 72, 0.06);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.unit-card::before {
-  content: '';
-  display: block;
-  height: 3px;
-  background: linear-gradient(90deg, var(--lighit2), #ce8c5b);
+  border: 1px solid rgba(0, 55, 72, 0.12);
+  border-radius: 16px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .unit-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 26px rgba(0, 55, 72, 0.13);
+  border-color: var(--lighit2);
+  box-shadow: 0 10px 24px rgba(0, 55, 72, 0.1);
 }
 
-/* حالة المباع */
-.unit-card--sold {
-  opacity: 0.6;
-  filter: grayscale(30%);
-}
-
-.unit-card--sold::before {
-  background: #d1d5db;
-}
-
-.uc-sold-ov {
-  position: absolute;
-  top: 10px;
-  inset-inline-end: 10px;
-  z-index: 10;
-}
-
-.uc-sold-badge {
-  background: #dcfce7;
-  color: #15803d;
-  border: 1px solid #86efac;
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 10px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-
-/* رأس: نوع + كود */
 .uc-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px 12px 4px;
-}
-
-.uc-type {
-  font-size: 10px;
-  font-weight: 700;
-  padding: 2px 8px;
-  border-radius: 999px;
-  background: rgba(206, 140, 91, 0.13);
-  color: #ce8c5b;
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-}
-
-.uc-type--roof {
-  background: rgba(0, 55, 72, 0.08);
-  color: var(--blue2);
+  gap: 8px;
 }
 
 .uc-code {
-  font-size: 13px;
+  font-size: 24px;
   font-weight: 800;
-  color: var(--lighit2);
-}
-
-/* السعر — العنصر الرئيسي */
-.uc-price {
-  padding: 6px 12px 10px;
-}
-
-.uc-amount {
-  display: block;
-  font-size: 18px;
-  font-weight: 900;
+  line-height: 1.2;
   color: var(--blue2);
-  line-height: 1.1;
-  letter-spacing: -0.3px;
-}
-
-.uc-currency {
-  font-size: 10px;
-  color: #b0b8bf;
-  margin-top: 1px;
-  display: block;
-}
-
-/* فاصل */
-.uc-divider {
-  height: 1px;
-  background: #f3f4f6;
-  margin: 0 10px;
-}
-
-/* صف التفاصيل الأفقي */
-.uc-stats {
-  padding: 8px 10px 10px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: nowrap;
-}
-
-.uc-stat {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  font-size: 11px;
-  font-weight: 600;
-  color: #4b5563;
   white-space: nowrap;
 }
 
-.uc-stat i {
+.uc-status {
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: #00374817;
+  color: var(--blue2);
+}
+
+.uc-type {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #a5632f;
+}
+
+.uc-specs {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  border-top: 1px solid rgba(0, 55, 72, 0.1);
+}
+
+.uc-specs li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-top: 10px;
+  font-size: 13px;
+}
+
+.uc-specs i {
+  width: 16px;
+  text-align: center;
+  font-size: 12px;
   color: var(--lighit2);
-  font-size: 10px;
 }
 
-.uc-sep {
-  width: 1px;
-  height: 12px;
-  background: #e5e7eb;
-  flex-shrink: 0;
+.uc-label {
+  color: #5f6f7a;
 }
 
+.uc-value {
+  margin-inline-start: auto;
+  font-weight: 700;
+  color: var(--blue2);
+  white-space: nowrap;
+}
 
+/* حالة المباع */
+.unit-card--sold {
+  background: #f6f7f8;
+  border-color: transparent;
+}
+
+.unit-card--sold:hover {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.unit-card--sold .uc-code,
+.unit-card--sold .uc-type,
+.unit-card--sold .uc-value {
+  color: #66757f;
+}
+
+.unit-card--sold .uc-specs i {
+  color: #a9b4bb;
+}
+
+.unit-card--sold .uc-status {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+@media (max-width: 578px) {
+  .unit-card {
+    padding: 13px;
+  }
+
+  .uc-code {
+    font-size: 20px;
+  }
+}
 
 /* location */
 
@@ -580,69 +553,9 @@
   margin: 0;
 }
 
-.section-sub {
-  color: #6b7b86;
-  margin: 0;
-}
-
 /* Map Card */
-.map-card {
-  border: 1px solid rgba(0, 55, 72, .12);
-  border-radius: 18px;
-  overflow: hidden;
-  background: #fff;
-  box-shadow: 0 14px 30px rgba(0, 0, 0, .06);
-}
-
-.map-frame {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  min-height: 320px;
-}
-
-.map-frame iframe {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
 
 /* optional overlay to make it classy */
-.map-frame::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom,
-      rgba(0, 55, 72, .65) 0%,
-      rgba(0, 55, 72, .18) 45%,
-      rgba(0, 55, 72, 0) 75%);
-  pointer-events: none;
-}
-
-.map-meta {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  padding: 14px 14px 16px;
-  background: #fff;
-}
-
-.chip {
-  font-size: 13px;
-  padding: 7px 12px;
-  border-radius: 999px;
-  background: rgba(0, 87, 115, .10);
-  color: var(--blue1);
-  font-weight: 700;
-}
-
-.chip.outline {
-  background: transparent;
-  border: 1px solid rgba(0, 87, 115, .25);
-  color: var(--blue2);
-}
 
 /* Info Card */
 .info-card {
@@ -711,38 +624,6 @@
   margin-top: 2px;
 }
 
-.info-actions {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-.btn-main {
-  background: var(--blue2);
-  border-color: var(--blue2);
-  border-radius: 12px;
-  padding: 10px 14px;
-  font-weight: 800;
-}
-
-.btn-main:hover {
-  background: var(--blue1);
-  border-color: var(--blue1);
-}
-
-.btn-outline {
-  border-radius: 12px;
-  padding: 10px 14px;
-  font-weight: 800;
-  border-color: rgba(0, 55, 72, .25);
-  color: var(--blue2);
-}
-
-.btn-outline:hover {
-  background: rgba(0, 87, 115, .08);
-  border-color: rgba(0, 87, 115, .35);
-}
-
 .hint {
   color: #7b8b95;
   font-size: 12.5px;
@@ -751,10 +632,6 @@
 @media (max-width: 991.98px) {
   .info-grid {
     grid-template-columns: 1fr;
-  }
-
-  .map-frame {
-    min-height: 280px;
   }
 
   .swiper .swiper-slide {
