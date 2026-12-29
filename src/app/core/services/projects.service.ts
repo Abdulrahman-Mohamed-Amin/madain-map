@@ -36,10 +36,4 @@ export class ProjectsService {
     }
     return cached;
   }
-
-  /** لإجبار إعادة الجلب لو احتجنا بيانات محدّثة */
-  clearCache(): void {
-    this.projectsCache$ = undefined;
-    this.projectByIdCache.clear();
-  }
 }

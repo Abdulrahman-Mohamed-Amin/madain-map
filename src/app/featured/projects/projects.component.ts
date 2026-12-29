@@ -3,7 +3,6 @@ import { Component, OnInit } from '@angular/core';
 import { HeaderComponent } from '../../shared/header/header.component';
 import { FooterComponent } from '../../shared/footer/footer.component';
 import { MetaService } from '../../core/meta.service';
-import { ProjComponent } from "../home/proj/proj.component";
 import { TranslateModule } from '@ngx-translate/core';
 import { ActivatedRoute } from '@angular/router';
 import { ProjectsService } from '../../core/services/projects.service';

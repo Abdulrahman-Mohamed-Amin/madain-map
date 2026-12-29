@@ -12,29 +12,8 @@
 
 
 /* Header */
-.news__header {
-  text-align: center;
-  margin-bottom: 40px;
-}
-
-.news__title {
-  font-size: 32px;
-  font-weight: 800;
-  color: var(--dark);
-  margin: 0;
-}
-
-.news__subtitle {
-  margin-top: 10px;
-  color: #5f7b86;
-}
 
 /* Grid */
-.news__grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 22px;
-}
 
 /* Card */
 .news-card {

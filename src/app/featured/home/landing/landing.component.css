@@ -81,25 +81,6 @@
   animation: fade-in 0.8s ease 0.3s forwards;
 }
 
-.ey-line {
-  width: 40px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--lighit2));
-  flex-shrink: 0;
-}
-
-.hero-eyebrow .ey-line:last-child {
-  background: linear-gradient(270deg, transparent, var(--lighit2));
-}
-
-.ey-text {
-  font-size: 11px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  color: var(--lighit2);
-  white-space: nowrap;
-}
-
 /* ── Headline ──────────────────────────────────────────────── */
 .hero-h1 {
   margin: 0;
@@ -133,15 +114,6 @@
 }
 
 /* ── Subtitle ──────────────────────────────────────────────── */
-.hero-sub {
-  margin: 0;
-  font-size: clamp(13px, 1.2vw, 16px);
-  color: rgba(255, 255, 255, 0.55);
-  line-height: 1.9;
-  max-width: 520px;
-  opacity: 0;
-  animation: fade-in 0.8s ease 0.85s forwards;
-}
 
 /* ── Buttons ───────────────────────────────────────────────── */
 .hero-btns {
@@ -337,7 +309,6 @@
 
   .h1-filled  { font-size: clamp(30px, 8vw, 52px); letter-spacing: -0.5px; }
   .h1-outline { font-size: clamp(24px, 6.5vw, 42px); -webkit-text-stroke-width: 1px; }
-  .hero-sub   { font-size: 13px; line-height: 1.75; max-width: 100%; }
 
   .hbtn { padding: 11px 26px; font-size: 13px; }
 
@@ -358,13 +329,8 @@
     transform: translate(-50%, -54%);
   }
 
-  .ey-line { width: 20px; }
-  .ey-text { font-size: 9px; letter-spacing: 2px; }
-
   .h1-filled  { font-size: clamp(26px, 9vw, 40px); }
   .h1-outline { font-size: clamp(20px, 7.5vw, 32px); }
-
-  .hero-sub { font-size: 12px; line-height: 1.7; }
 
   .hbtn { padding: 10px 22px; font-size: 12px; }
 
@@ -395,8 +361,6 @@
   .h1-filled  { font-size: clamp(24px, 9.5vw, 34px); letter-spacing: -0.5px; }
   .h1-outline { font-size: clamp(18px, 8vw, 28px);   letter-spacing: -0.5px; }
 
-  .hero-sub { display: none; }
-
   .hero-btns  { gap: 10px; }
   .hbtn       { padding: 10px 20px; font-size: 12px; }
 
@@ -421,8 +385,6 @@
     gap: 10px;
     transform: translate(-50%, -52%);
   }
-
-  .hero-sub    { display: none; }
   .hero-stats  { bottom: 75px; padding: 8px 16px; gap: 12px; }
   .wave-svg    { height: 55px; min-height: 55px; }
   .scroll-hint { display: none; }

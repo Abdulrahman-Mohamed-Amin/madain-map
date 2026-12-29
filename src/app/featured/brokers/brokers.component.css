@@ -42,7 +42,6 @@
 .hero-text{display:flex;flex-direction:column;gap:4px;max-width:520px}
 .eyebrow{margin:0 0 4px;font-size:13px;line-height:19.5px;font-weight:500;color:var(--copper-dark)}
 .title{margin:0;font-size:20px;line-height:30px;font-weight:700;color:var(--text)}
-.lead{margin:0;font-size:13px;line-height:19.5px;color:var(--muted);text-wrap:pretty}
 
 /* ===== النموذج ===== */
 .container{max-width:560px;margin:0 auto;padding:32px 16px 64px}
@@ -93,8 +92,6 @@ fieldset.field>legend{margin-bottom:10px}
 
 /* ===== الموافقة والإرسال ===== */
 .actions{display:flex;flex-direction:column;gap:20px}
-.consent{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--text-2);cursor:pointer}
-.consent input{width:16px;height:16px;margin:0;accent-color:var(--primary)}
 .btn-submit{align-self:center;width:100%;max-width:260px;height:55px;margin-top:12px;border:none;border-radius:15px;background:var(--primary-mix);color:rgba(255,255,255,.909);font:inherit;font-size:14px;font-weight:500;cursor:pointer}
 .btn-submit:hover{background:var(--primary-mix-dark)}
 .btn-submit:disabled{opacity:.6;cursor:default}

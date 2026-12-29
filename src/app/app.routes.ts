@@ -1,18 +1,6 @@
 import { Routes } from '@angular/router';
 
 
-// export const routes: Routes = [
-//   { path: "", redirectTo: "home", pathMatch: "full" },
-//   { path: "home", component: HomeComponent },
-//   { path: "about", component: AboutComponent },
-//   { path: "services", component: ServicesComponent },
-//   { path: 'projects', component: ProjectsComponent },      
-//   { path: 'projects/:city', component: ProjectsComponent } ,
-//   { path: "contact", component: ContactComponent },
-//   { path: ":slug", component: ProjectDetilsComponent },
-//   { path: "**", component: HomeComponent }
-// ];
-
 export const routes: Routes = [
   { path: "", redirectTo: "home", pathMatch: "full" },
 

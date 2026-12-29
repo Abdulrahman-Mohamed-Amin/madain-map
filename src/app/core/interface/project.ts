@@ -80,7 +80,6 @@ export interface Unit {
   area: string;          // 135
   floor: string;         // 1
 
-  price: number;         // 680000
   isSealed: boolean;     // مباع ولا لا
 
   imagePath: string;     // /UnitImages/....

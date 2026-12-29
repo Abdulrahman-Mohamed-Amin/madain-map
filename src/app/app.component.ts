@@ -1,5 +1,5 @@
 import { isPlatformBrowser } from '@angular/common';
-import { Component, Inject, NgZone, OnInit, PLATFORM_ID } from '@angular/core';
+import { Component, Inject, OnInit, PLATFORM_ID } from '@angular/core';
 import {
   NavigationEnd,
   RouterModule,
@@ -20,13 +20,10 @@ import { LoaderComponent } from './shared/loader/loader.component';
   styleUrl: './app.component.css'
 })
 export class AppComponent implements OnInit {
-  title = 'madain';
-
   constructor(
     private router: Router,
-    private ngZone: NgZone,
     private loaderSvc: LoaderService,
-    private langSvc: LanguageService,
+    _langSvc: LanguageService, // الحقن نفسه بيشغّل الخدمة ويحدد لغة الموقع
     @Inject(PLATFORM_ID) private platformId: Object
   ) {}
 
